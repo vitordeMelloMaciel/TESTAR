@@ -1,0 +1,9 @@
+.git
+
+.github
+
+_pycache_/
+
+*._pyc
+
+.env
